@@ -1,0 +1,120 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>E-Commerce Business Registration</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #f4f6f8;
+        }
+
+        .container {
+            width: 500px;
+            margin: 40px auto;
+            background: #ffffff;
+            padding: 25px;
+            border-radius: 8px;
+        }
+
+        h2 {
+            text-align: center;
+            margin-bottom: 20px;
+        }
+
+        label {
+            display: block;
+            margin-top: 12px;
+            font-weight: bold;
+        }
+
+        input, select {
+            width: 100%;
+            padding: 8px;
+            margin-top: 5px;
+        }
+
+        .checkbox {
+            margin-top: 15px;
+        }
+
+        button {
+            width: 100%;
+            padding: 10px;
+            margin-top: 20px;
+            background-color: #007bff;
+            color: white;
+            border: none;
+            cursor: pointer;
+        }
+
+        button:hover {
+            background-color: #0056b3;
+        }
+    </style>
+</head>
+<body>
+
+<div class="container">
+    <h2>E-Commerce Business Registration</h2>
+
+    <form>
+
+        <!-- Business Information -->
+        <label>Business Name</label>
+        <input type="text" required>
+
+        <label>Business Type</label>
+        <select required>
+            <option value="">--Select Business Type--</option>
+            <option>Sole Proprietor</option>
+            <option>Partnership</option>
+            <option>Company</option>
+        </select>
+
+        <label>Business Email</label>
+        <input type="email" required>
+
+        <label>Business Phone Number</label>
+        <input type="tel" required>
+
+        <!-- Owner Information -->
+        <label>Owner Full Name</label>
+        <input type="text" required>
+
+        <label>National ID / Passport Number</label>
+        <input type="text" required>
+
+        <!-- Country of Origin -->
+        <label>Country of Origin</label>
+        <select required>
+            <option value="">--Select Country--</option>
+            <option>Kenya</option>
+            <option>Uganda</option>
+            <option>Tanzania</option>
+            <option>Rwanda</option>
+            <option>South Africa</option>
+            <option>Nigeria</option>
+        </select>
+
+        <!-- Account Details -->
+        <label>Username</label>
+        <input type="text" required>
+
+        <label>Password</label>
+        <input type="password" required>
+
+        <label>Confirm Password</label>
+        <input type="password" required>
+
+        <div class="checkbox">
+            <input type="checkbox" required> I agree to the terms and conditions
+        </div>
+
+        <button type="submit">Register Business</button>
+
+    </form>
+</div>
+
+</body>
+</html>
